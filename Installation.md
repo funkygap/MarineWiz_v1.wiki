@@ -17,3 +17,4 @@ Here is a list of alternative installation methods.
 1. _This method is not fully tested_
 1. **Use your imagination!**
 
+Hi... tihs is a revision test of wiki page~
